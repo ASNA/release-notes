@@ -2,6 +2,18 @@
 
 This is the repository of release notes for ASNA product downloads.
 
+#### Release date: 2026-12-02 Family: otis 
+* [Browser-Terminal-with-DataGate-WebPak-17.1.23.0.html](https://asna.github.io/release-notes/2026-12-02-otis/Browser-Terminal-with-DataGate-WebPak-17.1.23.0.html)
+* [Monarch-Nomad-17.1.19.0.html](https://asna.github.io/release-notes/2026-12-02-otis/Monarch-Nomad-17.1.19.0.html)
+* [Visual-RPG-for-.NET-17.1.24.0.html](https://asna.github.io/release-notes/2026-12-02-otis/Visual-RPG-for-.NET-17.1.24.0.html)
+* [Wings-Design-Aid-11.1.23.0.html](https://asna.github.io/release-notes/2026-12-02-otis/Wings-Design-Aid-11.1.23.0.html)
+
+#### Release date: 2026-12-02 Family: datagate17.1 
+* [DataGate-Component-Suite-17.1.24.0.html](https://asna.github.io/release-notes/2026-12-02-datagate17.1/DataGate-Component-Suite-17.1.24.0.html)
+* [DataGate-for-SQL-Server-17.1.24.0.html](https://asna.github.io/release-notes/2026-12-02-datagate17.1/DataGate-for-SQL-Server-17.1.24.0.html)
+* [DataGate-Monitor-17.1.20.0.html](https://asna.github.io/release-notes/2026-12-02-datagate17.1/DataGate-Monitor-17.1.20.0.html)
+* [DataGate-Studio-17.1.24.0.html](https://asna.github.io/release-notes/2026-12-02-datagate17.1/DataGate-Studio-17.1.24.0.html)
+
 #### Release date: 2026-11-24 Family: datagate17.1-beta 
 * [DataGate-Component-Suite-17.1.24.0.html](https://asna.github.io/release-notes/2026-11-24-datagate17.1-beta/DataGate-Component-Suite-17.1.24.0.html)
 * [DataGate-for-SQL-Server-17.1.24.0.html](https://asna.github.io/release-notes/2026-11-24-datagate17.1-beta/DataGate-for-SQL-Server-17.1.24.0.html)
