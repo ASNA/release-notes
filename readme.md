@@ -13,6 +13,7 @@ This is the repository of release notes for ASNA product downloads.
 * [DataGate-for-SQL-Server-17.1.24.0.html](https://asna.github.io/release-notes/2026-12-02-datagate17.1/DataGate-for-SQL-Server-17.1.24.0.html)
 * [DataGate-Monitor-17.1.20.0.html](https://asna.github.io/release-notes/2026-12-02-datagate17.1/DataGate-Monitor-17.1.20.0.html)
 * [DataGate-Studio-17.1.24.0.html](https://asna.github.io/release-notes/2026-12-02-datagate17.1/DataGate-Studio-17.1.24.0.html)
+* [dg400-17.1.23.0.html](https://asna.github.io/release-notes/2026-12-02-datagate17.1/dg400-17.1.23.0.html)
 
 #### Release date: 2026-11-24 Family: datagate17.1-beta 
 * [DataGate-Component-Suite-17.1.24.0.html](https://asna.github.io/release-notes/2026-11-24-datagate17.1-beta/DataGate-Component-Suite-17.1.24.0.html)
