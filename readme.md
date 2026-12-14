@@ -2,6 +2,33 @@
 
 This is the repository of release notes for ASNA product downloads.
 
+#### Release date: 2026-12-14 Family: quebec-beta 
+* [Browser-Terminal-with-DataGate-WebPak-18.0.28.0.html](https://asna.github.io/release-notes/2026-12-14-quebec-beta/Browser-Terminal-with-DataGate-WebPak-18.0.28.0.html)
+* [Encore-RPG-5.0.30.0.html](https://asna.github.io/release-notes/2026-12-14-quebec-beta/Encore-RPG-5.0.30.0.html)
+* [Monarch-12.0.26.0.html](https://asna.github.io/release-notes/2026-12-14-quebec-beta/Monarch-12.0.26.0.html)
+* [Synon-Escape-12.0.23.0.html](https://asna.github.io/release-notes/2026-12-14-quebec-beta/Synon-Escape-12.0.23.0.html)
+* [Visual-RPG-for-.NET-18.0.29.0.html](https://asna.github.io/release-notes/2026-12-14-quebec-beta/Visual-RPG-for-.NET-18.0.29.0.html)
+* [Wings-Design-Aid-12.0.29.0.html](https://asna.github.io/release-notes/2026-12-14-quebec-beta/Wings-Design-Aid-12.0.29.0.html)
+
+#### Release date: 2026-12-14 Family: otis-beta 
+* [Browser-Terminal-with-DataGate-WebPak-17.1.25.0.html](https://asna.github.io/release-notes/2026-12-14-otis-beta/Browser-Terminal-with-DataGate-WebPak-17.1.25.0.html)
+* [Monarch-Nomad-17.1.21.0.html](https://asna.github.io/release-notes/2026-12-14-otis-beta/Monarch-Nomad-17.1.21.0.html)
+* [Visual-RPG-for-.NET-17.1.26.0.html](https://asna.github.io/release-notes/2026-12-14-otis-beta/Visual-RPG-for-.NET-17.1.26.0.html)
+* [Wings-Design-Aid-11.1.25.0.html](https://asna.github.io/release-notes/2026-12-14-otis-beta/Wings-Design-Aid-11.1.25.0.html)
+
+#### Release date: 2026-12-14 Family: datagate18.0-beta 
+* [DataGate-Component-Suite-18.0.29.0.html](https://asna.github.io/release-notes/2026-12-14-datagate18.0-beta/DataGate-Component-Suite-18.0.29.0.html)
+* [DataGate-for-IBM-i-18.0.14.0.html](https://asna.github.io/release-notes/2026-12-14-datagate18.0-beta/DataGate-for-IBM-i-18.0.14.0.html)
+* [DataGate-for-SQL-Server-18.0.29.0.html](https://asna.github.io/release-notes/2026-12-14-datagate18.0-beta/DataGate-for-SQL-Server-18.0.29.0.html)
+* [DataGate-Monitor-18.0.22.0.html](https://asna.github.io/release-notes/2026-12-14-datagate18.0-beta/DataGate-Monitor-18.0.22.0.html)
+* [DataGate-Studio-18.0.29.0.html](https://asna.github.io/release-notes/2026-12-14-datagate18.0-beta/DataGate-Studio-18.0.29.0.html)
+
+#### Release date: 2026-12-14 Family: datagate17.1-beta 
+* [DataGate-Component-Suite-17.1.26.0.html](https://asna.github.io/release-notes/2026-12-14-datagate17.1-beta/DataGate-Component-Suite-17.1.26.0.html)
+* [DataGate-for-SQL-Server-17.1.26.0.html](https://asna.github.io/release-notes/2026-12-14-datagate17.1-beta/DataGate-for-SQL-Server-17.1.26.0.html)
+* [DataGate-Monitor-17.1.22.0.html](https://asna.github.io/release-notes/2026-12-14-datagate17.1-beta/DataGate-Monitor-17.1.22.0.html)
+* [DataGate-Studio-17.1.26.0.html](https://asna.github.io/release-notes/2026-12-14-datagate17.1-beta/DataGate-Studio-17.1.26.0.html)
+
 #### Release date: 2026-12-02 Family: otis 
 * [Browser-Terminal-with-DataGate-WebPak-17.1.23.0.html](https://asna.github.io/release-notes/2026-12-02-otis/Browser-Terminal-with-DataGate-WebPak-17.1.23.0.html)
 * [Monarch-Nomad-17.1.19.0.html](https://asna.github.io/release-notes/2026-12-02-otis/Monarch-Nomad-17.1.19.0.html)
