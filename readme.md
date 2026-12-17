@@ -3,7 +3,7 @@
 This is the repository of release notes for ASNA product downloads.
 
 #### Release date: 2026-12-17 Family: dolphin-beta 
-* [Visual-RPG-Classic-5.2.15.0.html](https://asna.github.io/release-notes/2026-12-17-dolphin-beta/Visual-RPG-Classic-5.2.15.0.html)
+* [Visual-RPG-Classic-5.3.5.0.html](https://asna.github.io/release-notes/2026-12-17-dolphin-beta/Visual-RPG-Classic-5.3.5.0.html)
 
 #### Release date: 2026-12-14 Family: quebec-beta 
 * [Browser-Terminal-with-DataGate-WebPak-18.0.28.0.html](https://asna.github.io/release-notes/2026-12-14-quebec-beta/Browser-Terminal-with-DataGate-WebPak-18.0.28.0.html)
