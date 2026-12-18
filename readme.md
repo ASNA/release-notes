@@ -2,6 +2,9 @@
 
 This is the repository of release notes for ASNA product downloads.
 
+#### Release date: 2026-12-18 Family: dolphin-beta 
+* [Visual-RPG-Classic-5.3.6.0.html](https://asna.github.io/release-notes/2026-12-18-dolphin-beta/Visual-RPG-Classic-5.3.6.0.html)
+
 #### Release date: 2026-12-17 Family: dolphin-beta 
 * [Visual-RPG-Classic-5.3.5.0.html](https://asna.github.io/release-notes/2026-12-17-dolphin-beta/Visual-RPG-Classic-5.3.5.0.html)
 
